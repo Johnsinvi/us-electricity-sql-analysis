@@ -1,0 +1,53 @@
+state_code,state_name,census_region,is_aggregate
+AK,Alaska,West,0
+AL,Alabama,South,0
+AR,Arkansas,South,0
+AZ,Arizona,West,0
+CA,California,West,0
+CO,Colorado,West,0
+CT,Connecticut,Northeast,0
+DC,District of Columbia,South,0
+DE,Delaware,South,0
+FL,Florida,South,0
+GA,Georgia,South,0
+HI,Hawaii,West,0
+IA,Iowa,Midwest,0
+ID,Idaho,West,0
+IL,Illinois,Midwest,0
+IN,Indiana,Midwest,0
+KS,Kansas,Midwest,0
+KY,Kentucky,South,0
+LA,Louisiana,South,0
+MA,Massachusetts,Northeast,0
+MD,Maryland,South,0
+ME,Maine,Northeast,0
+MI,Michigan,Midwest,0
+MN,Minnesota,Midwest,0
+MO,Missouri,Midwest,0
+MS,Mississippi,South,0
+MT,Montana,West,0
+NC,North Carolina,South,0
+ND,North Dakota,Midwest,0
+NE,Nebraska,Midwest,0
+NH,New Hampshire,Northeast,0
+NJ,New Jersey,Northeast,0
+NM,New Mexico,West,0
+NV,Nevada,West,0
+NY,New York,Northeast,0
+OH,Ohio,Midwest,0
+OK,Oklahoma,South,0
+OR,Oregon,West,0
+PA,Pennsylvania,Northeast,0
+RI,Rhode Island,Northeast,0
+SC,South Carolina,South,0
+SD,South Dakota,Midwest,0
+TN,Tennessee,South,0
+TX,Texas,South,0
+US-TOTAL,United States (national total),,1
+UT,Utah,West,0
+VA,Virginia,South,0
+VT,Vermont,Northeast,0
+WA,Washington,West,0
+WI,Wisconsin,Midwest,0
+WV,West Virginia,South,0
+WY,Wyoming,West,0

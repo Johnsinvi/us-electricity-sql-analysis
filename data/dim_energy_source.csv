@@ -1,0 +1,15 @@
+energy_source,category,is_renewable,is_total
+Coal,Fossil,0,0
+Geothermal,Renewable,1,0
+Hydroelectric Conventional,Renewable,1,0
+Natural Gas,Fossil,0,0
+Nuclear,Nuclear,0,0
+Other,Other,0,0
+Other Biomass,Renewable,1,0
+Other Gases,Fossil,0,0
+Petroleum,Fossil,0,0
+Pumped Storage,Storage,0,0
+Solar Thermal and Photovoltaic,Renewable,1,0
+Total,Total,0,1
+Wind,Renewable,1,0
+Wood and Wood Derived Fuels,Renewable,1,0
